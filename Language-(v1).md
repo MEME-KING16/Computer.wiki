@@ -1,3 +1,6 @@
+# Create new interpreter instance
+`const newinterpreter = new Interpreterv1()`
+
 # Set variable
 `interpreter.evaluate(interpreter.parse('let x = 5'))`
 
