@@ -1,4 +1,7 @@
 # Create new interpreter instance
+```javascript
+console.log('')
+``` 
 `const newinterpreter = new Interpreterv1()`
 
 # Set variable
