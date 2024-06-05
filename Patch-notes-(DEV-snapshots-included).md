@@ -76,3 +76,12 @@
 
 **Key Features:**
 - Added ability to add files to the taskbar by using their id
+
+## Snapshot 1.4.1-DEV-SNAPSHOT+20240605
+
+**Release Date:** 2024-06-05
+
+**Key Features:**
+- made taskbar go all the way from one side to the other to make it easier to click 
+- added other small improvements
+
