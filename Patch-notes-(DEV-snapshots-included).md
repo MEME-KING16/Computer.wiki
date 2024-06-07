@@ -82,6 +82,13 @@
 **Release Date:** 2024-06-05
 
 **Key Features:**
-- made taskbar go all the way from one side to the other to make it easier to click 
-- added other small improvements
+- Made taskbar go all the way from one side to the other to make it easier to click 
+- Added other small improvements
 
+## Snapshot 1.4.1-DEV-SNAPSHOT+20240606
+
+**Release Date:** 2024-06-06
+
+**Key Features:**
+- Fixed issue where the right click on the taskbar still stopped working after opening a window
+- Fixed rare issue where window would lose drag randomly
