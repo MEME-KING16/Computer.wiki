@@ -92,3 +92,11 @@
 **Key Features:**
 - Fixed issue where the right click on the taskbar still stopped working after opening a window
 - Fixed rare issue where window would lose drag randomly
+
+## Snapshot 1.4.1-DEV-SNAPSHOT+20240623
+
+**Release Date:** 2024-06-23
+
+**Key Features:**
+- Revamped css
+- Made css version specififc
