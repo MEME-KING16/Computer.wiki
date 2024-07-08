@@ -100,3 +100,10 @@
 **Key Features:**
 - Revamped css
 - Made css version specififc
+
+## RC 1.4.1-rc1
+
+**Release Date:** 2024-07-08
+
+**Key Features:**
+- added os moding support change Computer.modded to true to use custom/local versions
