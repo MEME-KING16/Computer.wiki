@@ -99,7 +99,7 @@
 
 **Key Features:**
 - Revamped css
-- Made css version specififc
+- Made css version specific
 
 ## RC 1.4.1-rc1
 
@@ -107,3 +107,16 @@
 
 **Key Features:**
 - added os moding support change Computer.modded to true to use custom/local versions
+
+## Version 1.4.1
+
+**Release Date:** 2024-07-09
+
+**Key Features:**
+- Added ability to add files to the taskbar by using their id
+- Made taskbar go all the way from one side to the other to make it easier to click
+- Fixed issue where the right click on the taskbar still stopped working after opening a window
+- Fixed rare issue where window would lose drag randomly
+- Revamped css
+- Made css version specififc
+- Added Computer.loadCustomVersion so you can now load custom versions
