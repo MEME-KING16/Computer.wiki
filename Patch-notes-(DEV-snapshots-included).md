@@ -118,5 +118,5 @@
 - Fixed issue where the right click on the taskbar still stopped working after opening a window
 - Fixed rare issue where window would lose drag randomly
 - Revamped css
-- Made css version specififc
+- Made css version specific
 - Added Computer.loadCustomVersion so you can now load custom versions
