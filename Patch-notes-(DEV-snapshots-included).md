@@ -120,3 +120,11 @@
 - Revamped css
 - Made css version specific
 - Added Computer.loadCustomVersion so you can now load custom versions
+
+## Snapshot 1.5-DEV-SNAPSHOT+20240902
+
+**Release Date:** 2024-09-02
+
+**Key Features:**
+- IMAGES
+- Major bug fixes
